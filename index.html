@@ -33,6 +33,7 @@ ul{margin:0;padding-left:1.15em}li{margin-bottom:10px;max-width:66ch}li::marker{
 .cap{font-size:14px;color:var(--soft);margin-top:10px}.blue .cap{color:#dfe5ff}
 .proj{margin-top:44px}.proj+.proj{margin-top:72px;padding-top:56px;border-top:1px solid var(--line)}
 .proj>p{margin-top:14px}
+.src{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:600}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:28px;align-items:start}
 dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:28px 0 0}dt{font-size:15px;color:var(--soft)}dd{margin:0;font-size:clamp(24px,3.4vw,38px);font-weight:650;font-stretch:112%;line-height:1.15;color:var(--copper)}
 dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
@@ -70,6 +71,7 @@ footer .act{margin-top:28px}
 <section class="band" id="projects"><div class="in"><h2>Antenna projects</h2>
 <article class="proj"><h3>A 3.5 GHz patch made 16.2% smaller with a ground slot</h3>
 <p>Microstrip patch antenna with a defected ground structure (DGS), for 5G n78 applications. A rectangular slot under the patch lengthens the ground-current path and lowers the resonance, so a shorter patch can work at the same frequency.</p>
+<a class="src" href="https://github.com/NAVNEETRAI7/dgs-patch-antenna-3p5GHz">DGS patch scripts and plots on GitHub</a>
 <dl><div><dt>Simulated S₁₁ at 3.5 GHz</dt><dd>≈ −43.5 dB</dd></div><div><dt>Minimum VSWR</dt><dd>≈ 1.01</dd></div><div><dt>−10 dB bandwidth</dt><dd>≈ 90 MHz</dd></div></dl>
 <div class="two plots"><figure><img src="img/dgs-s11.png" width="1363" height="545" alt="HFSS plot of S11 against frequency with a single dip at 3.5 GHz"><figcaption class="cap">S₁₁ of the final design, ANSYS HFSS.</figcaption></figure>
 <figure><img src="img/dgs-gain.png" width="560" height="495" alt="HFSS polar gain pattern at 3.5 GHz with a broadside main lobe and a smaller back lobe"><figcaption class="cap">Gain pattern in dB at 3.5 GHz. Red is φ = 0°, green is φ = 90°.</figcaption></figure></div>
@@ -77,6 +79,7 @@ footer .act{margin-top:28px}
 <ul><li>Swept slot length first, then patch length, then inset depth, and finished with a combined length and inset sweep.</li><li>Kept about the same bandwidth as the full-size reference patch.</li><li>The trade-off is a stronger back lobe, because the ground slot also radiates backward.</li></ul></div></article>
 <article class="proj"><h3>A dual-band inverted-L monopole for 3.5 GHz and 5 GHz WLAN</h3>
 <p>Printed monopole with two inverted-L strips and a partial, notched ground plane. The long strip sets the lower band and the short strip sets the upper band.</p>
+<a class="src" href="https://github.com/NAVNEETRAI7/dual-band-monopole-antenna">Monopole script and tuning data on GitHub</a>
 <div class="two"><svg viewBox="0 0 440 372" role="img" aria-label="Scale drawing of the dual-band monopole on a 24 by 30 mm board"><g transform="translate(150 340) scale(10.6 -10.6)"><rect x="-12" width="24" height="30" fill="url(#fr)"/><path d="M-12 0H12V11H2V10H-2V11H-12z" fill="#8c8a6a" opacity=".75"/><path d="M-1.53 0H1.53V11.5H1.5V13H7.3V15H1.5V21.5H-11.2V19.5H-1.5V11.5H-1.53z" fill="url(#cu)"/></g>
 <g font-size="16" fill="currentColor"><g stroke="currentColor" stroke-width="1.2"><path d="M166 122H292M228 192H292M240 280H292"/></g><text x="298" y="127">Long strip</text><text x="298" y="197">Short strip</text><text x="298" y="285">Partial ground</text><text x="150" y="364" text-anchor="middle">24 × 30 × 1.6 mm FR-4</text></g></svg>
 <div><h4>Simulated −10 dB bands</h4><div class="tick"><span>3 GHz</span><span>4</span><span>5</span><span>6</span><span>7 GHz</span></div>
